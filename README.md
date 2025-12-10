@@ -53,9 +53,6 @@ npm run build
 
 The built files will be in the `dist` directory.
 
-### Deployment
-
-See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed instructions on deploying to GitHub Pages.
 
 ## 🎨 Customization
 
@@ -132,7 +129,7 @@ Feel free to fork this project and make it your own! Some ideas:
 - Mobile app version
 
 ## 📄 License
-
+ @"Asha H"
 MIT License - feel free to use this project for personal or commercial purposes.
 
 ## ⭐ Why This Gets Views
@@ -144,5 +141,6 @@ MIT License - feel free to use this project for personal or commercial purposes.
 - **Shareable** - Perfect for showcasing your development skills
 
 ---
-
+follow up live---- **https://daylytics.netlify.app/**
 Made with ❤️ for a better life
+
